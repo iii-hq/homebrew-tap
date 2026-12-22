@@ -1,16 +1,16 @@
 class Iii < Formula
   desc "WebSocket-based process communication engine"
   homepage "https://github.com/iii-hq/iii"
-  version "0.28.0"
+  version "0.28.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/iii-hq/iii/releases/download/iii/v0.28.0/iii-aarch64-apple-darwin.tar.gz"
-      sha256 "3807152b41d8930d78521b99c6889883fe99ef07e4aaa6388a14751da57f3fbf"
+      url "https://github.com/iii-hq/iii/releases/download/iii/v0.28.1/iii-aarch64-apple-darwin.tar.gz"
+      sha256 "0ae3545e9ba62f27ba17140e80a0fcbc9b487250ab4adeb812201838982e0edb"
     else
-      url "https://github.com/iii-hq/iii/releases/download/iii/v0.28.0/iii-x86_64-apple-darwin.tar.gz"
-      sha256 "205add6ab32ea506db11cf329a8734cfbe1beda113fec0313ddb171d6fc1d35a"
+      url "https://github.com/iii-hq/iii/releases/download/iii/v0.28.1/iii-x86_64-apple-darwin.tar.gz"
+      sha256 "b8cb4a5336af0f4141a631e3593640911695959d8d2f0220569cea5e52b1aac4"
     end
   end
 
